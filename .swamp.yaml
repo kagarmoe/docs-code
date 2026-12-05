@@ -1,8 +1,8 @@
-swampVersion: 20261130.205119.0
+swampVersion: 20261204.083637.0
 initializedAt: "2026-10-16T05:12:23.327Z"
 repoId: e0d556a5-9630-4996-a4e7-d257082837f5
 tools:
   - claude
 defaultVault: default
 gitignoreManaged: true
-upgradedAt: "2026-11-30T21:22:56.484Z"
+upgradedAt: "2026-12-05T04:20:30.175Z"
